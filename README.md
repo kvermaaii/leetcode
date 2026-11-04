@@ -5,12 +5,12 @@ This repository is organized topic-wise so you can quickly revise for DSE interv
 > **How to use:** Tick the checkbox in each topic table when you revise that question. Some questions intentionally appear in multiple topics/patterns.
 
 
-**Total questions indexed:** 185
+**Total questions indexed:** 186
 
 
 ## Topic Index
 
-- [Arrays](#arrays) (111)
+- [Arrays](#arrays) (112)
 - [Hashing](#hashing) (16)
 - [Two Pointers](#two-pointers) (11)
 - [Sliding Window](#sliding-window) (13)
@@ -94,6 +94,7 @@ This repository is organized topic-wise so you can quickly revise for DSE interv
 | - [ ] | 906 | [Walking Robot Simulation](./906-walking-robot-simulation/README.md) | Medium | Medium | [Code](./906-walking-robot-simulation/walking-robot-simulation.java) | [Link](https://leetcode.com/problems/walking-robot-simulation) | A robot on an infinite XY-plane starts at point (0, 0) facing north. The robot receives an array of integers commands... |
 | - [ ] | 1046 | [Max Consecutive Ones III](./1046-max-consecutive-ones-iii/README.md) | Medium | Medium | [Code](./1046-max-consecutive-ones-iii/max-consecutive-ones-iii.java) | [Link](https://leetcode.com/problems/max-consecutive-ones-iii) | Given a binary array nums and an integer k , return the maximum number of consecutive 1 's in the array if you can fl... |
 | - [ ] | 1050 | [Construct Binary Search Tree from Preorder Traversal](./1050-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium | Medium | — | [Link](https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal) | Given an array of integers preorder, which represents the preorder traversal of a BST (i.e., binary search tree ), co... |
+| - [ ] | 1130 | [Last Stone Weight II](./1130-last-stone-weight-ii/README.md) | Medium | Medium | [Code](./1130-last-stone-weight-ii/last-stone-weight-ii.java) | [Link](https://leetcode.com/problems/last-stone-weight-ii) | You are given an array of integers stones where stones[i] is the weight of the i th stone. |
 | - [ ] | 1370 | [Count Number of Nice Subarrays](./1370-count-number-of-nice-subarrays/README.md) | Medium | Medium | [Code](./1370-count-number-of-nice-subarrays/count-number-of-nice-subarrays.java) | [Link](https://leetcode.com/problems/count-number-of-nice-subarrays) | Given an array of integers nums and an integer k . A continuous subarray is called nice if there are k odd numbers on... |
 | - [ ] | 1445 | [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](./1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/README.md) | Medium | Medium | [Code](./1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.java) | [Link](https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) | Given an array of integers arr and two integers k and threshold , return the number of sub-arrays of size k and avera... |
 | - [ ] | 1475 | [Maximum Sum BST in Binary Tree](./1475-maximum-sum-bst-in-binary-tree/README.md) | Hard | High | [Code](./1475-maximum-sum-bst-in-binary-tree/maximum-sum-bst-in-binary-tree.java) | [Link](https://leetcode.com/problems/maximum-sum-bst-in-binary-tree) | Given a binary tree root , return the maximum sum of all keys of any sub-tree which is also a Binary Search Tree (BST) . |
