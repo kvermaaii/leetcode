@@ -1,35 +1,36 @@
 class Solution {
     public List<List<Integer>> threeSum(int[] nums) {
-        //this solution is in constant memory
+        List<List<Integer>> result = new ArrayList<>();
         int n = nums.length;
-        List<List<Integer>> answer = new ArrayList<>();
         Arrays.sort(nums);
-        for(int i = 0; i < n-2; i++){
+        for (int i = 0; i < n-2; i++) {
             if(i != 0 && nums[i] == nums[i-1]) continue;
-            int target = -nums[i];
-            int start = i+1; 
-            int end = nums.length - 1;
-            System.out.println(nums[i]);
-            while(start < end){
-                if(start != i+1 && nums[start] == nums[start-1]){
-                    start++;
-                    continue;
+            int left = i+1;
+            int right = n-1;
+            while(left < right) {
+    
+                int sum = nums[i] + nums[left] + nums[right];
+                if (sum == 0) {
+                    List<Integer> li = new ArrayList<>();
+                    li.add(nums[i]);
+                    li.add(nums[left]);
+                    li.add(nums[right]);
+                    result.add(li);
+                    left++;
+                    right--;
+                    while(left < right && nums[left] == nums[left-1]){
+                        left++;
+                    }
+                    while(left < right && nums[right] == nums[right+1]){
+                        right--;
+                    }
+                }else if(sum < 0){
+                    left++;
+                }else{
+                    right--;
                 }
-                int n1 = nums[start];
-                int n2 = target - n1;
-                while(start + 1 < end && nums[end] > n2){
-                    end--;
-                }
-                if(nums[end] == n2){
-                    List<Integer> list = new ArrayList<>();
-                    list.add(nums[i]);
-                    list.add(nums[start]);
-                    list.add(nums[end]);
-                    answer.add(list);
-                }
-                start++;
-            } 
+            }
         }
-        return answer;
+        return result;
     }
 }
