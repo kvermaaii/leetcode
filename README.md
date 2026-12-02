@@ -5,18 +5,18 @@ This repository is organized topic-wise so you can quickly revise for DSE interv
 > **How to use:** Tick the checkbox in each topic table when you revise that question. Some questions intentionally appear in multiple topics/patterns.
 
 
-**Total questions indexed:** 186
+**Total questions indexed:** 187
 
 
 ## Topic Index
 
-- [Arrays](#arrays) (112)
+- [Arrays](#arrays) (113)
 - [Hashing](#hashing) (16)
 - [Two Pointers](#two-pointers) (11)
 - [Sliding Window](#sliding-window) (13)
 - [Prefix Sum](#prefix-sum) (4)
 - [Binary Search](#binary-search) (15)
-- [Sorting / Ordering](#sorting--ordering) (22)
+- [Sorting / Ordering](#sorting--ordering) (23)
 - [Stack / Monotonic Stack](#stack--monotonic-stack) (8)
 - [Queue / Deque](#queue--deque) (5)
 - [Heap / Priority Queue](#heap--priority-queue) (3)
@@ -41,6 +41,7 @@ This repository is organized topic-wise so you can quickly revise for DSE interv
 | - [ ] | 15 | [3Sum](./15-3sum/README.md) | Medium | High | [Code](./15-3sum/3sum.java) | [Link](https://leetcode.com/problems/3sum) | Given an integer array nums, return all the triplets [nums[i], nums[j], nums[k]] such that i != j , i != k , and j !=... |
 | - [ ] | 23 | [Merge k Sorted Lists](./23-merge-k-sorted-lists/README.md) | Hard | High | [Code](./23-merge-k-sorted-lists/merge-k-sorted-lists.java) | [Link](https://leetcode.com/problems/merge-k-sorted-lists) | You are given an array of k linked-lists lists , each linked-list is sorted in ascending order. |
 | - [ ] | 26 | [Remove Duplicates from Sorted Array](./26-remove-duplicates-from-sorted-array/README.md) | Easy | Medium | [Code](./26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.java) | [Link](https://leetcode.com/problems/remove-duplicates-from-sorted-array) | Given an integer array nums sorted in non-decreasing order , remove the duplicates in-place such that each unique ele... |
+| - [ ] | 31 | [Next Permutation](./31-next-permutation/README.md) | Medium | Medium | [Code](./31-next-permutation/next-permutation.java) | [Link](https://leetcode.com/problems/next-permutation) | A permutation of an array of integers is an arrangement of its members into a sequence or linear order. |
 | - [ ] | 33 | [Search in Rotated Sorted Array](./33-search-in-rotated-sorted-array/README.md) | Medium | Medium | [Code](./33-search-in-rotated-sorted-array/search-in-rotated-sorted-array.c) | [Link](https://leetcode.com/problems/search-in-rotated-sorted-array) | There is an integer array nums sorted in ascending order (with distinct values). |
 | - [ ] | 39 | [Combination Sum](./39-combination-sum/README.md) | Medium | Medium | [Code](./39-combination-sum/combination-sum.java) | [Link](https://leetcode.com/problems/combination-sum) | Given an array of distinct integers candidates and a target integer target , return a list of all unique combinations... |
 | - [ ] | 40 | [Combination Sum II](./40-combination-sum-ii/README.md) | Medium | Medium | [Code](./40-combination-sum-ii/combination-sum-ii.java) | [Link](https://leetcode.com/problems/combination-sum-ii) | Given a collection of candidate numbers ( candidates ) and a target number ( target ), find all unique combinations i... |
@@ -239,6 +240,7 @@ This repository is organized topic-wise so you can quickly revise for DSE interv
 | - [ ] | 21 | [Merge Two Sorted Lists](./21-merge-two-sorted-lists/README.md) | Easy | High | [Code](./21-merge-two-sorted-lists/merge-two-sorted-lists.java) | [Link](https://leetcode.com/problems/merge-two-sorted-lists) | You are given the heads of two sorted linked lists list1 and list2 . |
 | - [ ] | 23 | [Merge k Sorted Lists](./23-merge-k-sorted-lists/README.md) | Hard | High | [Code](./23-merge-k-sorted-lists/merge-k-sorted-lists.java) | [Link](https://leetcode.com/problems/merge-k-sorted-lists) | You are given an array of k linked-lists lists , each linked-list is sorted in ascending order. |
 | - [ ] | 26 | [Remove Duplicates from Sorted Array](./26-remove-duplicates-from-sorted-array/README.md) | Easy | Medium | [Code](./26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.java) | [Link](https://leetcode.com/problems/remove-duplicates-from-sorted-array) | Given an integer array nums sorted in non-decreasing order , remove the duplicates in-place such that each unique ele... |
+| - [ ] | 31 | [Next Permutation](./31-next-permutation/README.md) | Medium | Medium | [Code](./31-next-permutation/next-permutation.java) | [Link](https://leetcode.com/problems/next-permutation) | A permutation of an array of integers is an arrangement of its members into a sequence or linear order. |
 | - [ ] | 33 | [Search in Rotated Sorted Array](./33-search-in-rotated-sorted-array/README.md) | Medium | Medium | [Code](./33-search-in-rotated-sorted-array/search-in-rotated-sorted-array.c) | [Link](https://leetcode.com/problems/search-in-rotated-sorted-array) | There is an integer array nums sorted in ascending order (with distinct values). |
 | - [ ] | 46 | [Permutations](./46-permutations/README.md) | Medium | Medium | [Code](./46-permutations/permutations.java) | [Link](https://leetcode.com/problems/permutations) | Given an array nums of distinct integers, return all the possible permutations . You can return the answer in any ord... |
 | - [ ] | 60 | [Permutation Sequence](./60-permutation-sequence/README.md) | Hard | High | [Code](./60-permutation-sequence/permutation-sequence.java) | [Link](https://leetcode.com/problems/permutation-sequence) | The set [1, 2, 3, ..., n] contains a total of n! unique permutations. |
